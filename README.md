@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 👨‍🚀 About Me<br><br>Hey there! I'm **Akshat Singh** 👋  <br><br>💻 Tech enthusiast | 🚀 Future Engineer | 🤖 AI Explorer  <br><br>I love turning ideas into reality using **code + creativity**.  <br>From building web apps to experimenting with **IoT projects**, I'm always exploring new possibilities.<br><br>🔍 Currently learning:<br>- Full Stack Development  <br>- Data Structures & Algorithms  <br>- AI & IoT Integration  <br><br>🎯 Mission: Build smart systems that actually solve real problems.<br><br>---<br><br>✨ *Stay hungry. Stay building.*
+## 👨‍🚀 About Me<br><br>Hey there! I'm **Akshat Singh Mahur** 👋  <br><br>💻 Tech enthusiast | 🚀 Future Engineer | 🤖 AI Explorer  <br><br>I love turning ideas into reality using **code + creativity**.  <br>From building web apps to experimenting with **IoT projects**, I'm always exploring new possibilities.<br><br>🔍 Currently learning:<br>- Full Stack Development  <br>- Data Structures & Algorithms  <br>- AI & IoT Integration  <br><br>🎯 Mission: Build smart systems that actually solve real problems.<br><br>---<br><br>✨ *Stay hungry. Stay building.*
 
 
 ## 🌐 Socials:
